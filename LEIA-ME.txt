@@ -1,0 +1,26 @@
+CALCULADORA FIBRAPLUS — VERSÃO WEB INSTALÁVEL (PWA)
+
+O QUE ESTÁ INCLUÍDO
+- index.html: aplicativo com as três calculadoras.
+- manifest.webmanifest: configura a instalação na tela inicial.
+- service-worker.js: permite abrir offline depois do primeiro acesso online.
+- icons/: ícones do aplicativo.
+
+IMPORTANTE
+O PWA precisa ser publicado em um endereço HTTPS para que iPhone e Android permitam a instalação e o cache offline. Abrir o index.html diretamente ou enviá-lo pelo WhatsApp NÃO substitui a publicação.
+
+PUBLICAÇÃO GRATUITA PELO GITHUB PAGES
+1. Entre em https://github.com e crie uma conta, se ainda não tiver.
+2. Crie um repositório público chamado calculadora-fibraplus.
+3. Envie TODOS os arquivos desta pasta para a raiz do repositório (index.html, manifest.webmanifest, service-worker.js, pasta icons e este LEIA-ME).
+4. No repositório, abra Settings > Pages.
+5. Em Build and deployment, selecione Deploy from a branch; escolha a branch main e a pasta /(root), depois Save.
+6. Aguarde o GitHub publicar. O endereço será parecido com https://SEU-USUARIO.github.io/calculadora-fibraplus/.
+7. Abra esse endereço no Safari do iPhone ou Chrome do Android e adicione à tela inicial.
+
+INSTALAR
+- iPhone: Safari > Compartilhar > Adicionar à Tela de Início > Adicionar.
+- Android: Chrome > menu ⋮ > Instalar aplicativo (ou Adicionar à tela inicial).
+
+OBSERVAÇÃO
+A primeira abertura deve ser feita com internet. Depois que o cache for instalado, a calculadora pode abrir offline. Se houver uma atualização futura, basta substituir os arquivos no repositório e abrir novamente com internet.
